@@ -102,13 +102,18 @@ A simple job portal where recruiters post openings and candidates browse, search
 
 [🔗 View the repository](https://github.com/UdayandSawant/hirehub-job-portal)
 
-### 📦 E-Commerce Data Pipeline
-`Python` `SQL Server` `SQLAlchemy`
+💸 SpendWise: Expense Tracker
+`Java` `Spring Boot` `H2 / MySQL` `HTML` `CSS` `JavaScript`
 
-- 🗄️ Designed a **relational database schema** covering customers, orders, products, order items and payments
-- 🔄 Built a pipeline that cleans, merges and loads **5 linked datasets** into the database programmatically
-- 🧠 Wrote advanced SQL with **window functions** (`NTILE`, `LAG`, `ROW_NUMBER`) for segmentation and month-over-month growth
-- 📊 Delivered a dashboard that surfaced a **56.6% late-delivery rate**
+A simple expense tracker where you add your spending, pick a month and see where your money goes, built with a Spring Boot REST backend and a plain HTML, CSS and JavaScript dashboard.
+
+* ➕ Add, edit and delete expenses with category, date and note
+* 📅 Filter expenses by month
+* 📊 Monthly summary: total spent, top category and change vs last month, with a category donut chart
+* 🌙 Responsive dashboard with light and dark mode
+* 🗄️ Data stored through Spring Data JPA (H2 by default, switchable to MySQL)
+
+[🔗 View the repository](https://github.com/UdayandSawant/spendwise-expense-tracker)
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
 
